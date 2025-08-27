@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desing a pricing table</title>
+  </head>
+  <style>
+    .container {
+      display: grid;
+      grid-template-columns: 100px 100px 100px;
+      grid-template-rows: 100px 100px;
+      gap: 15px;
+    }
+
+    .box {
+      background: rgb(247, 245, 245);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 20px;
+      font-weight: bold;
+      border: 2px solid rgb(161, 157, 157);
+    }
+    .highlight {
+      background-color: rgb(209, 209, 236);
+      border: 2px solid black;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="box">Basic</div>
+      <div class="box highlight">Pro</div>
+      <div class="box">Enterprize</div>
+    </div>
+  </body>
+</html>
